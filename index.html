@@ -1,0 +1,85 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="hu"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Presscon Karácsonyi Varázslat&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: 'Georgia', serif; background: #fdfaf6; color: #333; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container { background: white; padding: 40px; border-radius: 2px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); max-width: 600px; text-align: center; border-top: 5px solid #d43f3a; position: relative; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 { color: #d43f3a; font-size: 24px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; margin-top: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>input { padding: 12px; width: 80%; border: 1px solid #ccc; border-radius: 4px; margin-bottom: 20px; font-size: 16px; outline: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button { background: #d43f3a; color: white; border: none; padding: 12px 30px; font-size: 16px; cursor: pointer; border-radius: 4px; transition: 0.3s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover { background: #b3322d; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#story-box { margin-top: 30px; line-height: 1.8; text-align: left; min-height: 100px; position: relative; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.chaos { color: #999; font-family: 'Courier New', monospace; font-size: 14px; word-break: break-all; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.final-text { animation: fadeIn 2s ease-in; color: #222; font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Logó stílusa */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-img {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 250px; /* A logó maximális szélessége */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: auto; <span class="Apple-converted-space">    </span>/* A magasság automatikusan igazodik */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px; /* Távolság a cím alatt */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block; <span class="Apple-converted-space">  </span>/* Blokk elemként viselkedjen */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-left: auto; /* Középre igazítás */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-right: auto; /* Középre igazítás */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="presscon-logo.png" alt="Presscon logó" class="logo-img"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Ünnepi Mesemondó&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Írja be a nevét, és nézze meg, mi történt a betűinkkel!&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;input type="text" id="userName" placeholder="Az Ön neve..."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="startMagic()"&gt;A mese indítása&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="story-box"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">function startMagic() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const name = document.getElementById('userName').value;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!name) { alert("Kérjük, adja meg a nevét a meséhez!"); return; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const box = document.getElementById('story-box');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box.innerHTML = '&lt;div class="chaos"&gt;B_e_t_ű_k_a_l_a_m_a_j_k_a... a kávéfoltok között... b-e-j-g-l-i m-o-r-z-s-á-k... s-z-e-r-k-e-s-z-t-ő-s-é-g... a nyomdagép rakoncátlankodik...&lt;/div&gt;';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>box.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="final-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Kedves ${name}!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Idén karácsonykor a Presscon szerkesztőségében elszabadultak a betűk! Beleestek a forró kávéba, bújócskát játszottak a bejgli morzsái között, és vad táncba kezdtek a nyomdagépen. Már-már azt hittük, káoszban maradunk...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;De szakértőink kezei alatt a betűk végül engedelmesen a helyükre ugrottak. Mondatokká formálódtak, és összeállt belőlük ez a hibátlan üzenet: &lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p style="text-align:center; font-style: italic;"&gt;"Nagyon boldog, békés karácsonyt és sikerekben gazdag, elírás-mentes új évet kívánunk Önnek!"&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p style="text-align: right;"&gt;– A Presscon csapata&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, 2500);</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
